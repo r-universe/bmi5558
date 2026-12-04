@@ -1,5 +1,10 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "CEDA"]
+	path = CEDA
+	url = https://github.com/cran/CEDA
+[submodule "fmt"]
+	path = fmt
+	url = https://github.com/cran/fmt
